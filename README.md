@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # AI Room Occupancy Prediction
 
@@ -70,3 +71,7 @@ print("Predicted Occupancy:",
       metadata["class_names"][prediction])
 
 print("Class Probabilities:", probabilities)
+=======
+# AI-Room-Occupancy-Prediction
+Machine Learning-Based Multi-Class Room Occupancy Prediction Using Environmental Sensors
+>>>>>>> 011d360613d807488506b162a3bee58af31e748f
